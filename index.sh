@@ -1,1 +1,2 @@
+# secret token for wb-eme
 export github_pat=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
